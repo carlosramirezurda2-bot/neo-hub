@@ -1,5 +1,5 @@
 --[[
-    NEO Hub v1.0 - Premium Edition
+    NEO SCRIPT v1.0 - Premium Edition
     discord.gg/FAjBda9fvh
 ]]
 
@@ -11,7 +11,7 @@ local CG = game:GetService("CoreGui")
 local TPS = game:GetService("TeleportService")
 local LP = Players.LocalPlayer
 
-if CG:FindFirstChild("NEO_Hub") then CG.NEO_Hub:Destroy() end
+if CG:FindFirstChild("NEO_Script") then CG.NEO_Script:Destroy() end
 
 _G.NEO_Fly = false
 _G.NEO_Noclip = false
@@ -23,7 +23,7 @@ local Waypoints = {}
 local FlySpeed = 80
 
 local SG = Instance.new("ScreenGui")
-SG.Name = "NEO_Hub"
+SG.Name = "NEO_Script"
 SG.ResetOnSpawn = false
 SG.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
 SG.IgnoreGuiInset = true
@@ -194,7 +194,7 @@ local Title = Instance.new("TextLabel")
 Title.Size = UDim2.new(0, 200, 1, 0)
 Title.Position = UDim2.new(0, 15, 0, 0)
 Title.BackgroundTransparency = 1
-Title.Text = "NEO HUB <font color='rgb(120,120,140)'>v1.0</font>"
+Title.Text = "NEO SCRIPT <font color='rgb(120,120,140)'>v1.0</font>"
 Title.RichText = true
 Title.Font = Enum.Font.GothamBold
 Title.TextSize = 15
@@ -384,7 +384,7 @@ local BT = Instance.new("TextLabel")
 BT.Size = UDim2.new(1, 0, 0, 30)
 BT.Position = UDim2.new(0, 0, 0, 20)
 BT.BackgroundTransparency = 1
-BT.Text = "NEO UNCOPYLOCKEDS"
+BT.Text = "NEO SCRIPT"
 BT.Font = Enum.Font.GothamBold
 BT.TextSize = 22
 BT.TextColor3 = Theme
@@ -724,7 +724,7 @@ CreateButton(Settings, "Copiar Enlace de Discord", function()
     if setclipboard then setclipboard("https://discord.gg/FAjBda9fvh") end
 end)
 
--- INFO DEL DISCORD (debajo del botón de copiar enlace)
+-- INFO DEL DISCORD
 local DiscordInfo = Instance.new("Frame")
 DiscordInfo.Size = UDim2.new(1, 0, 0, 75)
 DiscordInfo.BackgroundColor3 = Color3.fromRGB(30, 26, 38)
@@ -778,4 +778,4 @@ Tabs["Home"].Button.BackgroundColor3 = Theme
 Tabs["Home"].Button.TextColor3 = Color3.new(1, 1, 1)
 Tabs["Home"].Page.Visible = true
 
-print("[NEO Hub v1.0] Cargado | discord.gg/FAjBda9fvh")
+print("[NEO SCRIPT v1.0] Cargado | discord.gg/FAjBda9fvh")
